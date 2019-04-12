@@ -11,6 +11,6 @@ New members of the Fsociety team are updating and fixing issues as they come in!
 Go to here for where to go!
 
 - [Donate](http://b.link/ghfsd/)
-- [Install Guides](https://bit.ly/)
-- [Issues](https://bit.ly/)
-- [Contributors](https://bit.ly/)
+- [Install Guides](http://b.link/ghfsinstallers)
+- [Issues](http://b.link/ghfsissues)
+- [Contributors](http://b.link/ghfscontrib)
